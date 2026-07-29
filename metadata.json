@@ -1,0 +1,6 @@
+{
+  "name": "Code to Python Converter",
+  "description": "Convert source code from any programming language into Python using Gemini AI, with step-by-step explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
